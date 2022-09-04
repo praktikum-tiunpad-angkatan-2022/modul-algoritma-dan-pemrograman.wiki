@@ -6,7 +6,7 @@
   - [Statement](#statement)
   - [Komentar](#komentar)
   - [Error](#error)
-- [Variabel](variabel)
+- [Variabel](#variabel)
   - [Pendefinisian Variabel](#pendefinisian-variabel)
   - [Tipe Data Fundamental](#tipe-data-fundamental)
   - [Literal](#literal)
@@ -14,8 +14,8 @@
   - [Konstanta](#konstanta)
   - [Operator Aritmatika](#operator-aritmatika)
 - [Input dan Output](#input-dan-output)
-  - [Standard Output (Cout)](#standard-output-cout)
-  - [Standard Input (Cin)](#standard-input-cin)
+  - [Standard Output (cout)](#standard-output-cout)
+  - [Standard Input (cin)](#standard-input-cin)
 
 ## Pengenalan Bahasa C++
 
@@ -135,6 +135,8 @@ Runtime error terjadi jika secara kode yang ditulis telah sesuai sintaks, namun 
 // Karena tidak sesuai tujuannya, ini disebut runtime error
 cout << "Hollo WOrld!" << endl;
 ```
+
+[^ Kembali ke atas](#daftar-isi)
 
 ## Variabel
 
@@ -337,6 +339,8 @@ Untuk melakukan operasi matematika, kita dapat menggunakan operator aritmatika u
 |   /    | Pembagian dua operan                                  | `a / b` |
 |   %    | Menghitung sisa pembagian dua operan (operasi modulo) | `a % b` |
 
+[^ Kembali ke atas](#daftar-isi)
+
 ## Input dan Output
 
 Kita dapat membuat program yang dinamis dan interaktif dengan mengambil input dari pengguna (dari keyboard) dan mencetak hasil komputasinya di layar terminal. Operasi input-output pada C++ menggunakan abstraksi bernama __streams__ dari library `<iostream>`. Stream yang umum digunakan adalah `cout` untuk input dan `cin` untuk input.
@@ -478,3 +482,4 @@ getline(cin, nama); // input: "Bjarne Stroustrup"
 // nama = "Bjarne Stroustrup"
 ```
 
+[^ Kembali ke atas](#daftar-isi)
