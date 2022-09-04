@@ -364,8 +364,8 @@ Output standar dapat kita akses di layar melalui terminal/ konsol dengan stream 
 ```cpp
 string x = "cpp";
 cout << "Contoh output";  // mencetak "Contoh output" ke layar
-cout << 12; 			  // mencetak "12" ke layar
-cout << x; 				  // mencetak "cpp" ke layar
+cout << 12;               // mencetak "12" ke layar
+cout << x;                // mencetak "cpp" ke layar
 ```
 
 Perlu diperhatikan bahwa data yang masuk ke stream akan dicetak sebagaimana adanya tanpa spasi ataupun newline. Sehingga yang akan ditampilkan di layar adalah sebagai berikut.
