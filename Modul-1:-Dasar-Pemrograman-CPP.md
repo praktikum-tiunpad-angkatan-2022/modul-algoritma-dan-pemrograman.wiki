@@ -399,7 +399,7 @@ Ini baris kedua
 Ini baris ketiga
 ```
 
-Kita juga dapat memanfaatkan `endl` manipulator untuk membuat newline.
+Kita juga dapat memanfaatkan `endl` manipulator untuk membuat newline (Tidak disarankan digunakan).
 
 ```cpp
 cout << "Ini baris pertama" << endl;
@@ -473,6 +473,8 @@ Hal ini akan memasukkan input ke variabel a dan b. Segala bentuk whitespace (spa
 ```
 
 Input di atas akan meng-assign variabel a dengan 4 dan variabel b dengan 8.
+
+#### Menginput suatu kalimat berspasi
 
 Dikarenakan spasi akan memotong input, maka operasi input pada string dapat menggunakan fungsi `getline` yang mengambil `cin` sebagai argumen pertama dan variabel bertipe string pada argumen kedua.
 
