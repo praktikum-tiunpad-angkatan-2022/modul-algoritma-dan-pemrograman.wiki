@@ -76,7 +76,7 @@ Beberapa contoh library dasar C++ beserta kegunaannya ditampilkan sebagai beriku
 - `<iostream>` - Berisi fungsi standar untuk input-output. Fungsi di dalamnya dapat mengambil input dari pengguna dan mencetak output ke layar.
 - `<iomanip>` - Berisi manipulator output. Output yang dicetak dapat dimanipulasi menggunakan fungsi di library ini (misalnya mengubah format angka desimal dengan maksimal menampilkan 2 angka di belakang koma).
 - `<cmath>` - Berisi fungsi operasi matematika umum. Sebagai contoh `sqrt` (akar kuadrat), `pow` (pangkat/ eksponen), `cos` (cosinus), dan lainnya.  
-- `<string` - Berisi fungsi untuk memanipulasi `string`, yakni tipe data berupa kumpulan karakter.
+- `<string>` - Berisi fungsi untuk memanipulasi `string`, yakni tipe data berupa kumpulan karakter.
 
 Header file di atas tidak perlu kamu hapalkan semua di awal karena kita akan menggunakannya seiring kamu mempelajari materi di modul ini.
 
