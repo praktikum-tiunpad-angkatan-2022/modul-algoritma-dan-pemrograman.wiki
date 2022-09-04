@@ -482,4 +482,17 @@ getline(cin, nama); // input: "Bjarne Stroustrup"
 // nama = "Bjarne Stroustrup"
 ```
 
+Jika ingin menggunakan `cin >> ` dengan `getline` pada suatu program yang sama, disarankan agar menjalankan `cin.ignore()` sebelum melakukan `getline`
+
+```cpp
+int umur;
+string nama;
+
+cin >> umur;  // input: 10
+cin.ignore();
+getline(cin, nama); // input: "Bjarne Stroustrup"
+// umur = 10
+// nama = "Bjarne Stroustrup"
+```
+
 [^ Kembali ke atas](#daftar-isi)
