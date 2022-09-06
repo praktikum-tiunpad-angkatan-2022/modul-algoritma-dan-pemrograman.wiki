@@ -3,7 +3,6 @@
 - [Apa itu pemrograman?](#apa-itu-pemrograman)
 - [Apa itu algoritma?](#apa-itu-algoritma)
   - [Pseudocode](#pseudocode)
-
 - [Berkenalan dengan Lingkungan Pemrograman](#berkenalan-dengan-lingkungan-pemrograman)
 - [Panduan Tugas](#panduan-tugas)
 
@@ -116,7 +115,7 @@ __Compiler__ akan mengubah source code menjadi __machine code__ yang dapat dipah
 
 ## Panduan Tugas
 
-Pada setiap akhir praktikum, akan diberikan tugas yang perlu kamu kerjakan. Tugas ini akan diberikan via GitHub classroom sehingga persiapan seperti pembuatan akun GitHub dan instalasi Git harus dilakukan sebelumnya. Silakan ikuti langkah di server Discord Praktikum Algoritma dan Pemrograman 2022 pada channel `#announcement` jika kamu belum melakukannya.
+Pada setiap akhir praktikum, akan diberikan tugas yang perlu kamu kerjakan. Tugas ini akan diberikan via GitHub Classroom sehingga persiapan seperti pembuatan akun GitHub dan instalasi Git harus dilakukan sebelumnya. Silakan ikuti langkah di server Discord Praktikum Algoritma dan Pemrograman 2022 pada channel `#announcement` jika kamu belum melakukannya.
 
 Ikuti panduan di bawah ini untuk menerima dan mengerjakan tugas.
 
