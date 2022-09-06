@@ -3,14 +3,15 @@ Modul ini disusun oleh asisten praktikum Algoritma dan Pemrograman tahun 2022 se
 
 ## Daftar Modul dan Materi
 
-### Modul 0: Pengenalan Pemrograman
-- Apa itu programming?
-- Apa itu algoritma?
-- Berkenalan dengan lingkungan pemrograman
+### [Modul 0: Pengenalan Pemrograman](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-0:-Pengenalan-Pemrograman)
+- [Apa itu pemrograman?](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-0:-Pengenalan-Pemrograman#apa-itu-pemrograman)
+- [Apa itu algoritma?](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-0:-Pengenalan-Pemrograman#apa-itu-algoritma)
+- [Berkenalan dengan Lingkungan Pemrograman](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-0:-Pengenalan-Pemrograman#berkenalan-dengan-lingkungan-pemrograman)
+- [Panduan Tugas](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-0:-Pengenalan-Pemrograman#panduan-tugas)
 
-### Modul 1: Dasar Pemrograman C++
-- Pengenalan Bahasa C++
-- Variabel
-- Input dan Output
+### [Modul 1: Dasar Pemrograman C++](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-1:-Dasar-Pemrograman-CPP)
+- [Pengenalan Bahasa C++](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-1:-Dasar-Pemrograman-CPP#pengenalan-bahasa-c)
+- [Variabel](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-1:-Dasar-Pemrograman-CPP#variabel)
+- [Input dan Output](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-1:-Dasar-Pemrograman-CPP#input-dan-output)
 
 _Modul terus ditambahkan sepanjang praktikum berjalan_
