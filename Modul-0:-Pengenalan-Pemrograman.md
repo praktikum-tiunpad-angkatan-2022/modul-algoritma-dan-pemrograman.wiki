@@ -43,7 +43,7 @@ Untuk menyelesaikan masalah di atas, kita dapat menggunakan dua pendekatan. Pend
 Menggunakan pseudocode, kita dapat membuat urutan langkah untuk pendekatan pertama.
 
 ```
-tahun = 0, modal = 100000
+tahun = 0, saldo = 100000
 while saldo < 200000
 	tahun = tahun + 1
 	bunga = saldo x 0.05 (atau 5% bunga)
