@@ -36,7 +36,7 @@ int main()
 ```
 
 - ```cpp
-  #include <iostream
+  #include <iostream>
   ```
 
   Baris ini akan meminta compiler untuk menyisipkan library/ _file header_ `iostream`. Library `iostream` merupakan library standar C++ yang memiliki fungsi input dan output. Dalam kasus program ini, `cout` merupakan _stream object_ yang membutuhkan pemanggilan library `iostream` sehingga nantinya teks "Hello World!" dapat ditampilkan di layar.
@@ -343,7 +343,7 @@ Untuk melakukan operasi matematika, kita dapat menggunakan operator aritmatika u
 
 ## Input dan Output
 
-Kita dapat membuat program yang dinamis dan interaktif dengan mengambil input dari pengguna (dari keyboard) dan mencetak hasil komputasinya di layar terminal. Operasi input-output pada C++ menggunakan abstraksi bernama __streams__ dari library `<iostream>`. Stream yang umum digunakan adalah `cout` untuk input dan `cin` untuk input.
+Kita dapat membuat program yang dinamis dan interaktif dengan mengambil input dari pengguna (dari keyboard) dan mencetak hasil komputasinya di layar terminal. Operasi input-output pada C++ menggunakan abstraksi bernama __streams__ dari library `<iostream>`. Stream yang umum digunakan adalah `cout` untuk output dan `cin` untuk input.
 
 > Dikarenakan `cin` dan `cout` berada pada namespace `std` pada library `<iostream>`, kita perlu menuliskan namespace beserta object stream di dalamnya. Misalnya untuk mencetak teks pada layar maka akan ditulis:
 >
