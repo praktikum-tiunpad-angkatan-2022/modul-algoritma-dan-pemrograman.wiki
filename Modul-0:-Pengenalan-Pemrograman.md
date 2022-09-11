@@ -140,6 +140,16 @@ Ikuti panduan di bawah ini untuk menerima dan mengerjakan tugas.
 - Jalankan program kamu dan pastikan hasilnya sesuai output yang diminta. Jika terdapat input, urutan input harus sesuai.
 
 - Penilaian tugas praktikum akan dilakukan secara otomatis sesuai test case yang disediakan asisten. Autograding akan dilakukan untuk setiap soal selain soal _freeform_. Untuk mengetahui bagaimana program kamu sesuai dengan spesifikasi yang diminta asisten, lakukan push source code kamu ke GitHub.
+  
+  Lakukan konfigurasi git terlebih dahulu di terminal.
+
+  ```bash
+  git config --global user.name "username_github_kamu"
+  git config --global user.email "email_github_kamu"
+  ```
+
+  Jika sudah, lakukan push dengan command berikut.
+
   ```bash
   git add .
   git commit -m "menambah jawaban"
