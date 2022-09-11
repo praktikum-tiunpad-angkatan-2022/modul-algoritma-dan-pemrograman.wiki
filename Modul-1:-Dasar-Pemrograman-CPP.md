@@ -415,7 +415,7 @@ Namun perlu diketahui penggunaan `endl` akan menghapus buffer stream dan dapat m
 
 #### Output terformat
 
-Kita dapat membuat bilangan desimal yang dicetak hanya mempertahankan n-digit di belakang koma menggunakan manipulator `std::fixed` dan `std::setprecision`(n). Untuk menggunakan manipulator, tambahkan header `<iomanip>` di awal program.
+Kita dapat membuat bilangan desimal yang dicetak hanya mempertahankan n-digit di belakang koma menggunakan manipulator `std::fixed` dan `std::setprecision(n)`. Untuk menggunakan manipulator, tambahkan header `<iomanip>` di awal program.
 
 ```cpp
 #include <iomanip>
