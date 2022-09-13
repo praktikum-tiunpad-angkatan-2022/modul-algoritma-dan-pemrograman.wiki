@@ -1,8 +1,8 @@
 ## Daftar Isi
 
 * [Operator Relasional](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Operator-&-Conditional-Statement#operator-relasional)
-* Operator Logika
-* Conditional Statement
+* [Operator Logika](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Operator-&-Conditional-Statement#operator-logika)
+* [Conditional Statement](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Operator-&-Conditional-Statement#conditional-statement)
 
 ## Operator Relasional
 Operator relasional atau kesetaraan merupakan operator yang digunakan untuk menentukan relasi atau hubungan antar dua nilai
