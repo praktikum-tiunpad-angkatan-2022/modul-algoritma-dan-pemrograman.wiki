@@ -65,3 +65,116 @@ Operator yang digunakan untuk membandingkan dua kondisi logika dan akan menghasi
 | 1| 0 | 0 | 1 | 0 |
 | 0| 1 | 0 | 1 | 1 |
 | 0| 0 | 0 | 0 | 1 |
+
+## Conditional Statement
+Merupakan metode dasar untuk menjalankan program pada kondisi yang berbeda dan tergantung pada input yang diberikan. Terdapat struktur kontrol serta pemilihan sehingga mengizinkan user untuk memilih dan mengeksekusi blok kode spesifik sehingga dapat mengabaikan blok kode yang lain.
+
+### if
+if merupakan percabangan yang hanya memiliki satu buah blok pilihan dimana blok **if** akan berjalan saat kondisi masukan benar dan akan dilewati apabila kondisi masukan salah
+```
+#include <iostream>
+using namespace std;
+
+int main() {
+    int harga;
+    cout << "Masukkan harga : ";
+    cin >> harga;
+
+    if(harga > 50000) {
+        cout << "Anda mendapat potongan sebesar Rp10,000"<<endl;
+    }
+    cout << "Terima Kasih sudah berbelanja";
+}
+```
+
+
+### if-else
+if-else merupakan conditional statement yang memiliki dua blok pilihan dimana blok pertama untuk kondisi benar dan blok kedua untuk kondisi salah
+``` 
+#include <iostream>
+using namespace std;
+
+int main() {
+    int angka;
+    cout << "Masukkan angka : ";
+    cin >> angka;
+
+    if(angka > 10) {
+        cout << "Angka lebih besar dari 10";
+    }
+    else {
+        cout << "Angka kurang dari 10";
+    }
+} 
+```
+
+### if-else-if
+Secara struktur sama seperti if-else, hanya saja pada if-else-if parameternya tidak hanya terbatas pada dua parameter saja.
+```
+#include "iostream"
+using namespace std;
+
+int main() {
+    int nilai;
+    cout << "Nilai : ";
+    cin >> nilai;
+
+    if(nilai >= 80) {
+        cout << "A";
+    }
+    else if(nilai >= 68) {
+        cout << "B";
+    }
+    else if(nilai >= 56) {
+        cout << "C";
+    }
+    else if(nilai >= 45) {
+        cout << "D";
+    }
+    else if(nilai >= 0) {
+        cout << "E";
+    }
+    else if (nilai > 100) {
+        cout << "Nilai masukan anda salah";
+    }
+    else {
+        cout << "Nilai masukan anda salah";
+    }
+}
+```
+
+### switch-case
+merupakan bentuk lain dari conditional statement **if-else-if**, hanya saja switch-case tidak menerima operasi aritmatika sebagai parameter.
+
+```
+#include <iostream>
+using namespace std;
+
+int main(){
+
+    char huruf;
+
+    cout << "Inputkan huruf mutu: ";
+    cin >> huruf;
+
+    switch (toupper(huruf)){
+        case 'A':
+            cout << "Luar biasa" << endl;
+            break;
+        case 'B':
+            cout << "Bagus" << endl;
+            break;
+        case 'C':
+            cout << "Lulus" << endl;
+            break;
+        case 'D':
+            cout << "Remidi" << endl;
+            break;
+        case 'E':
+            cout << "Coba lagi tahun depan" << endl;
+            break;
+        default:
+            cout << "Huruf mutu Salah!" << endl;
+    }
+}
+```
