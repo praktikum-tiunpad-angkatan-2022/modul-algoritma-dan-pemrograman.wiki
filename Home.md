@@ -17,5 +17,5 @@ Modul ini disusun oleh asisten praktikum Algoritma dan Pemrograman tahun 2022 se
 ### [Modul 2: Operator & Conditional Statement](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Operator-&-Conditional-Statement)
 - [Operator Relasional](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Operator-&-Conditional-Statement#operator-relasional)
 - [Operator Logika](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Operator-&-Conditional-Statement#operator-logika)
-- [Conditonal Statement](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Operator-&-Conditional-Statement#conditional-statement)
+- [Conditonal Statement](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Operator-&-Conditional-Statement#conditional-statement)  
 _Modul terus ditambahkan sepanjang praktikum berjalan_
