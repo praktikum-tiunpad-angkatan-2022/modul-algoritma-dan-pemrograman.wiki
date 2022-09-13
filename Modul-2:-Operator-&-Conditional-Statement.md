@@ -59,6 +59,7 @@ Operator yang digunakan untuk membandingkan dua kondisi logika dan akan menghasi
 |  |Or| Menghasilkan **TRUE** jika salah satunya **TRUE** |
 | ! |Not| Menghasilkan **TRUE** jika nilai awalnya **FALSE** |
 
+### Tabel Kebenaran
 | X | Y           | X && Y | X or Y | !X   |
 | --|-------------|--------| ------|------|
 | 1| 1 | 1 | 1 | 0 |
