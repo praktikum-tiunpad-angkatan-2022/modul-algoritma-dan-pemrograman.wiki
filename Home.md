@@ -14,5 +14,5 @@ Modul ini disusun oleh asisten praktikum Algoritma dan Pemrograman tahun 2022 se
 - [Variabel](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-1:-Dasar-Pemrograman-CPP#variabel)
 - [Input dan Output](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-1:-Dasar-Pemrograman-CPP#input-dan-output)
 
-### [Modul 2: Operator & Conditional Statement]
+### [Modul 2: Operator & Conditional Statement](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Operator-&-Conditional-Statement)
 _Modul terus ditambahkan sepanjang praktikum berjalan_
