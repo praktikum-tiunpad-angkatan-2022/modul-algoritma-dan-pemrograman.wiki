@@ -1,6 +1,6 @@
 ## Daftar Isi
 
-* Operator Relasional
+* [Operator Relasional](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Operator-&-Conditional-Statement#operator-relasional)
 * Operator Logika
 * Conditional Statement
 
