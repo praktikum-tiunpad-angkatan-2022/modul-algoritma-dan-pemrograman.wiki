@@ -27,8 +27,8 @@ Apa bedanya `=` dan `==`?
 * `7 == 5` bernilai **FALSE** 
 
 ### Not Equal
-* `5 == 5` bernilai **FALSE**
-* `7 == 5` bernilai **TRUE** 
+* `5 != 5` bernilai **FALSE**
+* `7 != 5` bernilai **TRUE** 
 
 ### Less than
 * `5 < 5` bernilai **FALSE**
