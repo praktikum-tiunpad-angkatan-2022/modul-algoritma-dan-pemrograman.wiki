@@ -65,7 +65,9 @@ Operator yang digunakan untuk membandingkan dua kondisi logika dan akan menghasi
 | 1| 1 | 1 | 1 | 0 |
 | 1| 0 | 0 | 1 | 0 |
 | 0| 1 | 0 | 1 | 1 |
-| 0| 0 | 0 | 0 | 1 |
+| 0| 0 | 0 | 0 | 1 |  
+`1 = true`
+`0 = false`
 
 ## Conditional Statement
 Merupakan metode dasar untuk menjalankan program pada kondisi yang berbeda dan tergantung pada input yang diberikan. Terdapat struktur kontrol serta pemilihan sehingga mengizinkan user untuk memilih dan mengeksekusi blok kode spesifik sehingga dapat mengabaikan blok kode yang lain.
@@ -145,7 +147,7 @@ int main() {
 ```
 
 ### switch-case
-merupakan bentuk lain dari conditional statement **if-else-if**, hanya saja switch-case tidak menerima operasi aritmatika sebagai parameter.
+merupakan bentuk lain dari conditional statement **if-else-if** yang menggunakan operator relasional `==`.
 
 ```
 #include <iostream>
