@@ -55,14 +55,14 @@ Operator yang digunakan untuk membandingkan dua kondisi logika dan akan menghasi
 
 | Operator | Nama | Penjelasan |
 | ---------|------| ---------- |
-| &&|And| Menghasilkan **TRUE** jika keduanya **TRUE** |
-|  |Or| Menghasilkan **TRUE** jika salah satunya **TRUE** |
-| ! |Not| Menghasilkan **TRUE** jika nilai awalnya **FALSE** |
+| `&&` |And| Menghasilkan **TRUE** jika keduanya **TRUE** |
+| `\|\|` |Or| Menghasilkan **TRUE** jika salah satunya **TRUE** |
+| `!`  |Not| Menghasilkan **TRUE** jika nilai awalnya **FALSE** |
 
 ### Tabel Kebenaran
 `1 = true`
 `0 = false`
-| X | Y           | X && Y | X or Y | !X   |
+| X | Y           | X && Y | X \|\| Y | !X   |
 | --|-------------|--------| ------|------|
 | 1| 1 | 1 | 1 | 0 |
 | 1| 0 | 0 | 1 | 0 |
@@ -75,7 +75,7 @@ Merupakan metode dasar untuk menjalankan program pada kondisi yang berbeda dan t
 
 ### if
 if merupakan percabangan yang hanya memiliki satu buah blok pilihan dimana blok **if** akan berjalan saat kondisi masukan benar dan akan dilewati apabila kondisi masukan salah
-```
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -94,7 +94,7 @@ int main() {
 
 ### if-else
 if-else merupakan conditional statement yang memiliki dua blok pilihan dimana blok pertama untuk kondisi benar dan blok kedua untuk kondisi salah
-``` 
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -114,8 +114,8 @@ int main() {
 
 ### if-else-if
 Secara struktur sama seperti if-else, hanya saja pada if-else-if parameternya tidak hanya terbatas pada dua parameter saja.
-```
-#include "iostream"
+```cpp
+#include <iostream>
 using namespace std;
 
 int main() {
@@ -150,7 +150,7 @@ int main() {
 ### switch-case
 merupakan bentuk lain dari conditional statement **if-else-if** yang menggunakan operator relasional `==`.
 
-```
+```cpp
 #include <iostream>
 using namespace std;
 
