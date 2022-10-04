@@ -106,6 +106,7 @@ int main()
 
 ## Nested Loops
 Merupakan perulangan di dalam suatu perulangan. Contoh kasusnya adalah ketika ingin menampilkan tabel perpangkatan sebagai berikut : 
+
 ![image](https://user-images.githubusercontent.com/34783503/193738401-84af79b2-1040-4b3b-a8bf-934effe13871.png)
 
 Maka didefinisikan pseudocode sebagai berikut : 
