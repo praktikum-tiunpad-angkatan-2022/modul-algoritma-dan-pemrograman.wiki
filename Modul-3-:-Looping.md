@@ -119,6 +119,7 @@ For x from 1 to 10
         print x^n;
 ```
 Jika diilustrasikan ke dalam flowchart maka akan terlihat seperti berikut : 
+
 ![image](https://user-images.githubusercontent.com/34783503/193739031-eb2da282-9e51-429a-b0f8-c1302bc1d185.png)
 
 Contoh kode adalah sebagai berikut : 
@@ -163,4 +164,5 @@ int main()
 }
 ```
 Dan Hasil Outputnya adalah sebagai berikut : 
+
 ![image](https://user-images.githubusercontent.com/34783503/193739603-55de5465-88a7-4f8b-b81d-013c3c718a6c.png)
