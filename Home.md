@@ -17,5 +17,13 @@ Modul ini disusun oleh asisten praktikum Algoritma dan Pemrograman tahun 2022 se
 ### [Modul 2: Operator & Conditional Statement](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Operator-&-Conditional-Statement)
 - [Operator Relasional](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Operator-&-Conditional-Statement#operator-relasional)
 - [Operator Logika](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Operator-&-Conditional-Statement#operator-logika)
-- [Conditonal Statement](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Operator-&-Conditional-Statement#conditional-statement)  
+- [Conditonal Statement](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Operator-&-Conditional-Statement#conditional-statement)
+
+### [Modul 3: Looping](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Operator-&-Conditional-Statement)
+- [Apa Itu Looping?](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#apa-itu-looping?)
+- [While Loops](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#while-loops)
+- [Do-While Statement](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#do-while-loops)
+- [For Loops](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#for-loops)
+- [Nested Loops](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#nested-loops)
+
 _Modul terus ditambahkan sepanjang praktikum berjalan_
