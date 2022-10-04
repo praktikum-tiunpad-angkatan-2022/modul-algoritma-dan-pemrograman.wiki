@@ -13,14 +13,14 @@ Looping (Perulangan) merupakan bagian program yang diulang terus menerus hingga 
 ## While Loops
 Merupakan metode perulangan yang akan dijalankan selama kondisi yang didefinisikan terpenuhi. 
 Sintaks untuk perulangan While Loops adalah sebagai berikut : 
-```
+```cpp
 while (kondisi)
 {
     statements
 }
 ```
 Contoh penggunaan while loops dan flowchartnya:
-```
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -49,7 +49,7 @@ int main()
 ## Do-While Loops
 Merupakan metode perulangan yang akan dijalankan setidaknya sekali, baru kemudian mengecek kondisi setelah iterasi dijalankan.
 Sintaks untuk perulangan Do-While Loops adalah sebagai berikut : 
-```
+```cpp
 do
 {
     statements
@@ -57,7 +57,7 @@ do
 while (kondisi);
 ```
 Contoh penggunaan Do-While Loops dan flowchartnya : 
-```
+```cpp
 int value;
 do
 {
@@ -71,14 +71,14 @@ while (value >= 100);
 ## For Loops
 Merupakan metode perulangan yang dieksekusi sejumlah yang didefinisikan. Lebih banyak dikenal sebagai count-controlled loop dimana perulangan ini diulangi sejumlah jumlah yang didefinisikan (misal, jika didefinisikan perulangan ini harus diulangi 10 kali maka perulangan hanya akan berjalan 10 kali).
 Sintaks untuk perulangan For Loops adalah sebagai berikut : 
-```
+```cpp
 for (kondisi awal; kondisi akhir; update kondisi setelah setiap iterasi)
 {
     statements
 }
 ```
 Contoh penggunaan For Loops dan flowchartnya : 
-```
+```cpp
 #include <iostream>
 #include <iomanip>
 using namespace std;
@@ -123,7 +123,7 @@ Jika diilustrasikan ke dalam flowchart maka akan terlihat seperti berikut :
 ![image](https://user-images.githubusercontent.com/34783503/193739031-eb2da282-9e51-429a-b0f8-c1302bc1d185.png)
 
 Contoh kode adalah sebagai berikut : 
-```
+```cpp
 #include <iostream>
 #include <iomanip>
 #include <cmath>
