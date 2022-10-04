@@ -19,7 +19,7 @@ Modul ini disusun oleh asisten praktikum Algoritma dan Pemrograman tahun 2022 se
 - [Operator Logika](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Operator-&-Conditional-Statement#operator-logika)
 - [Conditonal Statement](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Operator-&-Conditional-Statement#conditional-statement)
 
-### [Modul 3: Looping](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Operator-&-Conditional-Statement)
+### [Modul 3: Looping](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-2:-Looping)
 - [Apa Itu Looping?](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#apa-itu-looping?)
 - [While Loops](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#while-loops)
 - [Do-While Statement](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#do-while-loops)
