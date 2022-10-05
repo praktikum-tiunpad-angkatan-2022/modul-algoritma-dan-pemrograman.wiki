@@ -1,9 +1,45 @@
 ## Daftar Isi
+* [Increment dan Decrement](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#increment-dan-decrement)
 * [Apa Itu Looping?](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#apa-itu-looping?)
 * [While Loops](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#while-loops)
 * [Do-While Statement](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#do-while-loops)
 * [For Loops](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#for-loops)
 * [Nested Loops](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#nested-loops)
+
+## Increment dan Decrement
+Increment berarti menaikkan (menambah) nilai suatu variabel, sementara decrement adalah kebalikannya (menurunkan/mengurangi nilai suatu variabel). 
+Untuk operator increment dan decrement dapat dilihat pada tabel berikut
+
+![image](https://user-images.githubusercontent.com/34783503/193954827-2d30830a-768a-4563-a81b-a4d5d7e4b198.png)
+
+Pre-increment dan pre-decrement operators melakukan increment atau decrement terhadap value dari suatu objek dan mengembalikan referensi pada hasil operasi tersebut.
+Post-increment dan post-decrement membuat salinan objek, menambah atau mengurangi nilai objek dan mengembalikan salinan dari sebelum increment atau decrement.
+
+Contoh kode : 
+```
+#include <iostream>
+ 
+int main()
+{
+    int n1 = 1;
+    int n2 = ++n1;
+    int n3 = ++ ++n1;
+    int n4 = n1++;
+//  int n5 = n1++ ++;   // error
+//  int n6 = n1 + ++n1; // undefined behavior
+    std::cout << "n1 = " << n1 << '\n'
+              << "n2 = " << n2 << '\n'
+              << "n3 = " << n3 << '\n'
+              << "n4 = " << n4 << '\n';
+}
+```
+Hasil : 
+```
+n1 = 5
+n2 = 2
+n3 = 4
+n4 = 4
+```
 
 ## Apa Itu Looping?
 Looping (Perulangan) merupakan bagian program yang diulang terus menerus hingga memenuhi suatu kondisi. Perulangan ini penting untuk kalkulasi yang membutuhkan langkah yang diulang dan untuk memproses input yang memiliki banyak data di dalamnya.
