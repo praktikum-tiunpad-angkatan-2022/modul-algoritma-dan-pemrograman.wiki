@@ -1,10 +1,10 @@
 ## Daftar Isi
-* [Increment dan Decrement](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#increment-dan-decrement)
-* [Apa Itu Looping?](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#apa-itu-looping?)
-* [While Loops](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#while-loops)
-* [Do-While Statement](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#do-while-loops)
-* [For Loops](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#for-loops)
-* [Nested Loops](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Looping#nested-loops)
+* [Increment dan Decrement](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Operator-Increment-dan-Decrement-serta-Looping-Statement#increment-dan-decrement)
+* [Apa Itu Looping?](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Operator-Increment-dan-Decrement-serta-Looping-Statement#apa-itu-looping?)
+* [While Loops](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Operator-Increment-dan-Decrement-serta-Looping-Statement#while-loops)
+* [Do-While Statement](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Operator-Increment-dan-Decrement-serta-Looping-Statement#do-while-loops)
+* [For Loops](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Operator-Increment-dan-Decrement-serta-Looping-Statement#for-loops)
+* [Nested Loops](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3:-Operator-Increment-dan-Decrement-serta-Looping-Statement#nested-loops)
 
 ## Increment dan Decrement
 Increment berarti menaikkan (menambah) nilai suatu variabel, sementara decrement adalah kebalikannya (menurunkan/mengurangi nilai suatu variabel). 
