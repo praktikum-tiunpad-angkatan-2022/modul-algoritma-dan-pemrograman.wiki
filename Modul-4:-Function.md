@@ -220,11 +220,11 @@ int main() {
 // Pendefinisian fungsi
 int minimum(int num1, int num2, int num3) {
     if (num1 <= num2 && num1 < num3)
-	    return num1;
+        return num1;
     else if (num2 <= num1 && num2 < num3)
-	    return num2;
+	return num2;
     else
-	    return num3;
+	return num3;
 }
 ```
 Fungsi diatas memiliki tiga parameter, menerima tiga argumen dari fungsi utama (_main_), menghitung bilangan minimal, dan mengembalikan hasil dengan tipe data `int`. Saat menemui _statement_ `return` pada fungsi, maka fungsi tersebut akan berhenti dieksekusi, kemudian kembali ke bagian kode yang memanggil fungsi tersebut. Setelah fungsi selesai dieksekusi, hasil dari fungsi tersebut di-_assign_ ke variabel `min` dan dicetak pada fungsi utama.
@@ -263,6 +263,12 @@ int main() {
     getline(cin, str);
     box_string(str);
 }
+```
+```cpp
+Masukkan string: Jatinangor Sumedang
+---------------------
+|Jatinangor Sumedang|
+---------------------
 ```
 Fungsi ini tidak menghitung nilai apapun, tetapi melakukan suatu operasi tertentu dan mengembalikannya ke pemanggil. Harus diingat bahwa pada contoh diatas tidak diperlukan statement _return_ karena __Void Function__ otomatis selesai dieksekusi pada akhir blok fungsi. Karena tidak ada _return value_, maka kamu tidak bisa memanggil fungsi ini pada suatu ekspresi. Sebagai contoh:
 * Kamu bisa memanggil `box_string("Unpad")`.
