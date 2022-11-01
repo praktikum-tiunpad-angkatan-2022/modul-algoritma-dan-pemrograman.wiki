@@ -27,4 +27,12 @@ Modul ini disusun oleh asisten praktikum Algoritma dan Pemrograman tahun 2022 se
 - [For Loops](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3-:-Operator-Increment-dan-Decrement-serta-Looping-Statement#for-loops)
 - [Nested Loops](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-3-:-Operator-Increment-dan-Decrement-serta-Looping-Statement#nested-loops)
 
+### [Modul 4: Function](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-4:-Function#daftar-isi)
+- [Pengenalan Fungsi](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-4:-Function#pengenalan-fungsi)
+- [Pendefinisian Fungsi](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-4:-Function#pendefinisian-fungsi)
+- [Prototype Fungsi](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-4:-Function#prototype-fungsi)
+- [Parameter Fungsi](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-4:-Function#parameter-fungsi)
+- [Pemanggilan Fungsi](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-4:-Function#pemanggilan-fungsi)
+- [Jenis Fungsi](https://github.com/praktikum-tiunpad-angkatan-2022/modul-algoritma-dan-pemrograman/wiki/Modul-4:-Function#jenis-fungsi)
+
 _Modul terus ditambahkan sepanjang praktikum berjalan_
