@@ -8,10 +8,10 @@
 * [Parameter Fungsi](#parameter-fungsi)
   * [Pass by Value](#pass-by-value)
   * [Pass by Reference](#pass-by-reference)
+* [Pemanggilan Fungsi](#pemanggilan-fungsi)
 * [Jenis Fungsi](#jenis-fungsi)
   * [Value-returning Function](#value-returning-function)
   * [Non Value-returning Function](#non-value-returning-function)
-* [Pemanggilan Fungsi](#pemanggilan-fungsi)
 
 ## Pengenalan Fungsi
 
@@ -93,19 +93,58 @@ void cetak() {
 
 ## Parameter Fungsi
 
-**Parameter** pada fungsi bersifat layaknya input yang diberikan kepada sebuah fungsi. Jumlah parameter pada sebuah fungsi bisa dibuat sebanyak-banyaknya sesuai kebutuhan.
+**Parameter** pada fungsi bersifat layaknya input yang diberikan kepada sebuah fungsi. Jumlah parameter pada sebuah fungsi dapat dibuat sebanyak-banyaknya sesuai kebutuhan.
 
-Penulisan parameter fungsi sama dengan pendefinisian variabel dan tiap parameter dipisahkan oleh operator (,).
+Penulisan parameter fungsi sama dengan pendefinisian variabel dan tiap parameter dipisahkan oleh tanda `,`.
 
     <tipe_data> <nama_parameter_1> , <tipe_data> <nama_parameter_2>, ...
     
-### Pass by Value
+Perlu diketahui, pada C++ argumen dari fungsi dapat dikirimkan dalam bentuk _value_ atau _reference_. Berikut kita akan membahas perbedaan dari pemanggilan fungsi menggunakan metode __Pass by Value__ dan __Pass by Reference__.
 
-TODO
+### Pass by Value
+Pada metode ini, nilai aktual yang dikirim sebagai argumen tidak berubah setelah dilakukan operasi pada fungsi yang memanggilnya. Mari kita perhatikan contoh berikut:
+```cpp
+#include<iostream>
+using namespace std;
+
+void passByValue(int x) {
+   x = 25;
+   cout << "Nilai x pada fungsi passByValue: " << x << "\n";
+}
+
+int main() {
+   int x = 10;
+   passByValue(x);
+   cout << "Nilai x pada fungsi utama: " << x << "\n";
+}
+```
+```cpp
+Nilai x pada fungsi passByValue: 25
+Nilai x pada fungsi utama: 10
+```
 
 ### Pass by Reference
 
-TODO
+Nilai aktual yang dikirim sebagai argumen diubah setelah dilakukan operasi pada fungsi yang memanggilnya. Pada metode __Pass by Reference__, fungsi akan membuat salinan referensi dari variabel terkait ke bagian _stack_ di memori. Metode ini menggunakan referensi alamat dari variabel untuk mendapatkan nilai. Jadi, ketika nilai diubah menggunakan referensi, maka nilai variabel yang sebenarnya juga ikut berubah. Mari kita perhatikan contoh berikut:
+```cpp
+#include<iostream>
+using namespace std;
+
+void passByReference(int &x) {
+   x = 25;
+   cout << "Nilai x pada fungsi passByReference: " << x << "\n";
+}
+
+int main() {
+   int x = 10;
+   passByReference(x);
+   cout << "Nilai x pada fungsi utama: " << x << "\n";
+}
+```
+```cpp
+Nilai x pada fungsi passByReference: 25
+Nilai x pada fungsi utama: 25
+```
 
 ## Pemanggilan Fungsi
 
@@ -144,7 +183,7 @@ Jenis fungsi juga dapat dibedakan berdasarkan pengembalian nilai dari suatu fung
 
 ### Value-returning Function
 
-__Value-returning Function__ adalah fungsi yang mengembalikan hasil dari perhitungan pada fungsi menggunakan sintaks _return_. _Return value_ adalah nilai yang dikembalikan ketika fungsi telah selesai dieksekusi. Jika kamu menginginkan fungsi yang jika dijalankan menghasilkan suatu output, kamu bisa menambahkan _keyword_ `return` dan mendefinisikan _return type_ dari fungsi tersebut. Fungsi yang memiliki _return type_ selain `void` pasti memiliki _return value_. Selain itu, nilai yang dikembalikan memiliki tipe data yang bersesuaian dengan _return type_\-nya.
+__Value-returning Function__ adalah fungsi yang mengembalikan hasil dari perhitungan pada fungsi menggunakan sintaks _return_. _Return value_ adalah nilai yang dikembalikan ketika fungsi telah selesai dieksekusi. Jika kamu menginginkan fungsi yang menghasilkan suatu _output_, kamu bisa menambahkan _keyword_ `return` dan mendefinisikan _return type_ dari fungsi tersebut. Fungsi yang memiliki _return type_ selain `void` pasti memiliki _return value_. Selain itu, nilai yang dikembalikan memiliki tipe data yang bersesuaian dengan _return type_\-nya.
 
 Berikut adalah sintaks untuk mendefinisikan __Value-returning Function__:
 ```cpp
@@ -188,9 +227,43 @@ int minimum(int num1, int num2, int num3) {
 	    return num3;
 }
 ```
-Fungsi diatas memiliki tiga parameter, menerima tiga argument dari fungsi utama (_main_), menghitung bilangan minimal, dan mengembalikan hasil dengan tipe data `int`. Saat menemui _statement_ `return` pada fungsi, maka fungsi tersebut akan berhenti dieksekusi, kemudian kembali ke bagian kode yang memanggil fungsi tersebut. Setelah fungsi selesai dieksekusi, hasil dari fungsi tersebut di-_assign_ ke variabel `min` dan dicetak pada fungsi utama.
+Fungsi diatas memiliki tiga parameter, menerima tiga argumen dari fungsi utama (_main_), menghitung bilangan minimal, dan mengembalikan hasil dengan tipe data `int`. Saat menemui _statement_ `return` pada fungsi, maka fungsi tersebut akan berhenti dieksekusi, kemudian kembali ke bagian kode yang memanggil fungsi tersebut. Setelah fungsi selesai dieksekusi, hasil dari fungsi tersebut di-_assign_ ke variabel `min` dan dicetak pada fungsi utama.
 
 ### Non Value-returning Function
 
-TODO
+__Non Value-returning Function__ adalah fungsi yang tidak mengembalikan nilai atau biasa disebut __Void Function__. Sebagai contoh, kamu ditugaskan untuk membuat fungsi pencetak string seperti berikut:
+```
+-------
+|Hello|
+-------
+```
+Namun, `string` yang berbeda dapat menggantikan kata "Hello" diatas. Berikut adalah implementasi fungsi diatas:
+```cpp
+#include <iostream>
+using namespace std;
 
+void box_string(string str) {
+    int n = str.length();
+    for (int i = 0; i < n + 2; i++) {
+        cout << "-";
+    }
+    cout << "\n";
+
+    cout << "|" << str << "|" << "\n";
+    
+    for (int i = 0; i < n + 2; i++){
+        cout << "-";
+    }
+    cout << "\n";
+}
+
+int main() {
+    string str;
+    cout << "Masukkan string: ";
+    getline(cin, str);
+    box_string(str);
+}
+```
+Fungsi ini tidak menghitung nilai apapun, tetapi melakukan suatu operasi tertentu dan mengembalikannya ke pemanggil. Harus diingat bahwa pada contoh diatas tidak diperlukan statement _return_ karena __Void Function__ otomatis selesai dieksekusi pada akhir blok fungsi. Karena tidak ada _return value_, maka kamu tidak bisa memanggil fungsi ini pada suatu ekspresi. Sebagai contoh:
+* Kamu bisa memanggil `box_string("Unpad")`.
+* Kamu tidak bisa melakukan _assign_, seperti `hasil = box_string("Unpad")` karena fungsi ini tidak mengembalikan nilai (error). 
