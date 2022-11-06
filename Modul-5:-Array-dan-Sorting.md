@@ -9,7 +9,7 @@
 
 ## Array
 
-Bayangkan jika kamu memiliki data berupa 10 angka hasil nilai tugas sebuah mata kuliah. 
+Bayangkan kamu memiliki data berupa 10 angka hasil nilai tugas sebuah mata kuliah. 
 
 `80, 49, 76, 99, 95, 96, 80, 83, 15, 50`
 
