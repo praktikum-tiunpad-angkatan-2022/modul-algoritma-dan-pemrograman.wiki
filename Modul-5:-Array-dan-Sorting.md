@@ -9,7 +9,7 @@
 
 ## Array
 
-Bayangkan kamu memiliki data berupa 10 angka hasil nilai tugas sebuah mata kuliah. 
+Bayangkan jika kamu memiliki data berupa 10 angka hasil nilai tugas sebuah mata kuliah. 
 
 `80, 49, 76, 99, 95, 96, 80, 83, 15, 50`
 
@@ -33,18 +33,18 @@ Sebagai contoh, cara menyimpan angka nilai seperti yang di atas:
 
 Selain cara yang di atas, ada beberapa cara lain untuk mendeklarasikan sebuah variabel array:
 
+* Mendeklarasikan tanpa isi array
+    ```cpp
+    int numbers[10];
+    ```
+    Masing-masing elemen array harus diberi nilai sebelum digunakan.
+
 * Mendeklarasikan dengan ukuran array berdasarkan variabel lain
     ```cpp
     int size = 10;
     int numbers[size];
     ```
     Perlu berhati-hati bahwa meskipun nilai variabel `size` berubah, ukuran array `numbers` tetap tidak berubah. 
-   
-* Mendeklarasikan tanpa isi array
-    ```cpp
-    int numbers[10];
-    ```
-    Masing-masing elemen array harus diberi nilai sebelum digunakan.
 
 * Mendeklarasikan tanpa memberi tahu ukuran array
     ```cpp
