@@ -1,13 +1,13 @@
 ## Daftar Isi
 
-- [Array?](#array)
+- [Array](#array)
     - [Pendefinisian Array](#pendefinisian-array)
     - [Penggunaan Array](#penggunaan-array)
     - [Algoritma Umum pada Array](#algoritma-umum-pada-array)
 - [Array Dua Dimensi](#array-dua-dimensi)
 - [Sorting](#sorting)
 
-## Array?
+## Array
 
 Bayangkan jika kamu memiliki data berupa 10 angka hasil nilai tugas sebuah mata kuliah. 
 
@@ -211,6 +211,8 @@ Sebagai contoh, kita akan menggunakan **Bubble Sort**. Pada dasarnya, bubble sor
 
 ![Visualisasi Bubble Sort](https://miro.medium.com/max/3840/1*p_wD00rbc6RkA8w6lqqCkg.gif)
 
+Kamu dapat menggunakan [visualgo](https://visualgo.net/en/sorting) Untuk melihat visualisasi algoritma-algoritma sorting secara *step-by-step*.
+
 Contoh di bawah adalah bubble sort untuk mengurutkan array secara ascending (kecil ke besar).
 
 * Psuedocode
@@ -246,5 +248,3 @@ Contoh di bawah adalah bubble sort untuk mengurutkan array secara ascending (kec
         }
     }
     ```
-
-Kamu dapat menggunakan [visualgo](https://visualgo.net/en/sorting) Untuk melihat visualisasi algoritma-algoritma sorting secara *step-by-step*.
