@@ -96,7 +96,7 @@ int main() {
 
 #### Array Sebagai Parameter Fungsi
 
-Karena array juga merupakan tipe data, variabel array dapat digunakan sebagai parameter dalam fungsi. Perhatikan bahwa fungsi `sizeof` tidak dapat digunakan pada parameter fungsi sehingga ukuran array juga harus diberikan sebagai parameter.
+Karena array juga merupakan tipe data, variabel array dapat digunakan sebagai parameter dalam fungsi. Fungsi `sizeof` tidak dapat digunakan pada array sebagai parameter fungsi sehingga ukuran array harus juga diberikan sebagai parameter.
 
 ```cpp
 float avg(int arr[], int size) {
