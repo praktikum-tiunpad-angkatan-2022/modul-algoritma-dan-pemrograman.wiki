@@ -100,12 +100,12 @@ Karena array juga merupakan tipe data, variabel array dapat digunakan sebagai pa
 
 ```cpp
 float avg(int arr[], int size) {
-    float average = 0;
+    float sum = 0;
     for (int i = 0; i < size; i++) {
-        average += arr[i];
+        sum += arr[i];
     }
 
-    return average / size;
+    return sum / size;
 }
 
 int main() {
