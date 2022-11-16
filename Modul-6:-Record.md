@@ -67,7 +67,7 @@ int main() {
     cout << mhsAmbis.nilaiUAS; // 100.0
     
     if (mhsAmbis.nilaiUTS <= 80) {
-        cout << mahasiswa1.nama 
+        cout << mhsAmbis.nama 
              << " perlu melakukan remedial UTS!";
         // Dicky Rahma Hermawan perlu melakukan remedial UTS!
     }   
@@ -105,7 +105,7 @@ Sebuah record dapat memiliki array sebagai membernya.
 ```cpp
 struct Mahasiswa {
     string nama;
-    int[5] nilaiTugas;
+    int nilaiTugas[5];
 };
 ```
 
