@@ -47,6 +47,43 @@ refNum *= num;
 cout << num << ' ' << refNum << '\n';
 ```
 
+## Aritmatika Pointer
+
+### Increment dan Decrement
+Pointer dapat bertambah atau berkurang (prefix dan postfix). Increment sebuah pointer memajukan nilai pointer ke elemen dalam array satu elemen melewati elemen yang saat ini diarahkan ke elemen. Decrement pointer memindahkannya ke elemen sebelumnya dalam array.
+Aritmatika pointer tidak diizinkan jika tipe yang ditunjuk pointer tidak lengkap. void selalu merupakan tipe yang tidak lengkap.
+
+```cpp
+char* str = new char[10]; // str = 0x010
+++str; // str = 0x011 in this case sizeof(char) = 1 byte
+int* arr = new int[10]; // arr = 0x00100
+++arr; // arr = 0x00104 if sizeof(int) = 4 bytes
+void* ptr = (void*)new char[10];
+++ptr; // void is incomplete
+```
+
+### Penjumlahan dan Pengurangan
+Nilai integer dapat ditambahkan ke pointer; mereka bertindak sebagai penambahan, tetapi dengan angka tertentu dan bukan dengan 1. Nilai bilangan bulat juga dapat dikurangkan dari pointer, bertindak sebagai pengurangan pointer. Seperti halnya increment/decrement, penunjuk harus menunjuk ke tipe yang lengkap.
+
+```cpp
+char* str = new char[10]; // str = 0x010
+str += 2; // str = 0x010 + 2 * sizeof(char) = 0x012
+int* arr = new int[10]; // arr = 0x100
+arr += 2; // arr = 0x100 + 2 * sizeof(int) = 0x108, assuming sizeof(int) == 4.
+```
+
+### Pointer Differencing
+Perbedaan antara dua pointer dengan tipe yang sama dapat dihitung. Kedua pointer harus berada dalam objek array yang sama; jika tidak, hasilnya tidak terdefinisi.
+
+Diberikan dua pointer P dan Q dalam array yang sama, jika P adalah elemen ke-i dalam array, dan Q adalah elemen ke-j, maka P - Q akan menjadi i - j. Jenis hasilnya adalah std::ptrdiff_t, dari <cstddef>.
+
+```cpp
+char* start = new char[10]; // str = 0x010
+char* test = &start[5];
+std::ptrdiff_t diff = test - start; //Equal to 5.
+std::ptrdiff_t diff = start - test; //Equal to -5; ptrdiff_t is signed.
+```
+
 ## Keyword New
 Merupakan keyword untuk memerintahkan komputer untuk mengalokasikan alamat memori baru untuk suatu variabel tanpa nilai.
 
