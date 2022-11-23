@@ -2,6 +2,11 @@
 
 - [Pointer](#pointer)
 - [Deklarasi Pointer](#deklarasi-record)
+- [References](#references)
+- [Aritmatika Pointer](#aritmatika-pointer)
+  * [Increment dan Decrement](#increment-dan-decrement)
+  * [Penjumlahan dan Pengurangan](#penjumlahan-dan-pengurangan)
+  * [Pointer Differencing](#pointer-differencing)
 - [Keyword New](#keyword-new)
 - [Pointer to Record](#pointer-to-record)
 
