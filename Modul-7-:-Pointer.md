@@ -16,7 +16,7 @@ Pointer merupakan variabel yang menyimpan alamat memori dari suatu objek. Pointe
 2. untuk meneruskan fungsi ke fungsi lain
 3. untuk mengiterasi elemen dalam array atau struktur data lainnya.
 
-Pointer menggunakan operator dereference (*) , address of (&) , dan arrow (->). Operator (*) dan (->) digunakan untuk mengakses memori yang ditunjuk, dan operator (&) digunakan untuk mendapatkan alamat di memori.
+Pointer menggunakan operator dereference (\*) , address of (&) , dan arrow (->). Operator (\*) dan (->) digunakan untuk mengakses memori yang ditunjuk, dan operator (&) digunakan untuk mendapatkan alamat di memori.
 
 Operator dereference (*) digunakan untuk mengakses memori dari suatu variabel, sementara operator arrow (->) digunakan untuk mengakses memori dari variabel dalam suatu record.
 
