@@ -5,9 +5,15 @@
 - [Menulis ke File](#menulis-ke-file)
 - [Karakter dan Tabel ASCII](#karakter-dan-tabel-ascii)
 
-Dalam C++, library untuk melakukan input/ output didasarkan pada konsep *stream*. *Input stream* merupakan sumber dan *output stream* adalah tujuannya. Selain menerima input/ output dari terminal, kita juga dapat menggunakan data dan menuliskannya ke file.
+Dalam C++, library untuk melakukan input/ output didasarkan pada konsep *stream*. *Input stream* merupakan sumber dan *output stream* adalah tujuannya. Selain menerima input/ output dari terminal, kita juga dapat membaca dan menuliskan data ke file.
 
 Untuk mengakses file, kita menggunakan *file stream*. Terdapat tiga tipe file stream, `ifstream` untuk input, `ofstream` untuk output, dan `fstream` untuk input dan output bersamaan.
+
+Misal menambah header `fstream`.
+
+```
+#include <fstream>
+```
 
 ## Membuka Stream
 
