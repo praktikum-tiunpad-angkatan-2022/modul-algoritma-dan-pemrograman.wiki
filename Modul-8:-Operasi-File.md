@@ -9,7 +9,7 @@ Dalam C++, library untuk melakukan input/ output didasarkan pada konsep *stream*
 
 Untuk mengakses file, kita menggunakan *file stream*. Terdapat tiga tipe file stream, `ifstream` untuk input, `ofstream` untuk output, dan `fstream` untuk input dan output bersamaan.
 
-Misal menambah header `fstream`.
+Tambahkan header `fstream` untuk dapat menggunakan *file stream*.
 
 ```
 #include <fstream>
