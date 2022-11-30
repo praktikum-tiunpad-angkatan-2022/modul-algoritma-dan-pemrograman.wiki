@@ -4,5 +4,5 @@ Modul ini disusun oleh asisten praktikum Algoritma dan Pemrograman tahun 2022 se
 Modul terus ditambahkan sepanjang praktikum berjalan
 
 ## Daftar Modul dan Materi
-Daftar modul dan materi dapat diakses lewat sidebar Pages
+Daftar modul dan materi dapat diakses lewat sidebar *Pages* 👉
 
